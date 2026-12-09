@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.3.1~ynh23] - 2026-12-09
+- Migrated upstream repository, documentation links, and source archive from Codeberg to GitLiberty (`gitliberty.unionlibertaireanarchiste.org`, commit `cf66b0a0`), so existing instances can check and apply updates from the new forge.
+
 ## [1.3.1~ynh22] - 2026-11-12
 - Moved the Composer installation to the `[resources.composer]` manifest resource (version 2.8.3), as required by packaging format 2.1: removed the deprecated `ynh_composer_install` helper and the `composer_version` variable from `scripts/_common.sh`.
 - Dependencies are now installed with `ynh_composer_exec` (run as the app user, with `COMPOSER_HOME` isolated in the install directory) in `scripts/install` and `scripts/upgrade`, which removes the `package_check` linter warning.

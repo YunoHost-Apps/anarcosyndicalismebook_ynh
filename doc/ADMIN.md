@@ -22,7 +22,7 @@ Le compte administrateur est créé automatiquement lors de l'installation. Util
 - **Auto-publication** — Configuration de la publication automatique vers Mastodon, Bluesky, Facebook, etc.
 - **Paramètres** — Personnalisation du site (Titre, SEO, Couleurs, Logos).
 - **Diagnostics** — Vérification de l'état de la base de données et des fichiers système.
-- **Mises à jour** — Vérification et installation des nouvelles versions depuis Codeberg.
+- **Mises à jour** — Vérification et installation des nouvelles versions depuis GitLiberty.
 
 ### Sauvegardes
 
