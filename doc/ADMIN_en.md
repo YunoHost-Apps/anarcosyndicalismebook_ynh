@@ -22,7 +22,7 @@ The administrator account is created automatically during installation. Use the 
 - **Auto-posting** — Setup for automatic publishing to Mastodon, Bluesky, Facebook, etc.
 - **Settings** — Site customization (Title, SEO, Colors, Logos).
 - **Diagnostics** — Verification of database integrity and system files.
-- **Updates** — Checking and installing new versions from Codeberg.
+- **Updates** — Checking and installing new versions from GitLiberty.
 
 ### Backups
 

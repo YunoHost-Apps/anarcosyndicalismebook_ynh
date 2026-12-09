@@ -13,7 +13,7 @@ if [ -n "$1" ]; then
     if [[ "$TARGET" =~ ^https?:// ]]; then
         sed -i "s|^[[:space:]]*url[[:space:]]*=.*|    url = \"$TARGET\"|" "$MANIFEST_FILE"
     elif [[ "$TARGET" =~ ^[0-9a-f]{7,40}$ ]]; then
-        NEW_URL="https://codeberg.org/Anarcosyndicalismebook/anarcosyndicalismebook/archive/${TARGET}.tar.gz"
+        NEW_URL="https://gitliberty.unionlibertaireanarchiste.org/Anarcosyndicalismebook/anarcosyndicalismebook/archive/${TARGET}.tar.gz"
         sed -i "s|^[[:space:]]*url[[:space:]]*=.*|    url = \"$NEW_URL\"|" "$MANIFEST_FILE"
     fi
 fi
