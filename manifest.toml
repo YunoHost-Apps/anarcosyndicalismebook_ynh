@@ -4,10 +4,10 @@ packaging_format = 2
 
 id = "anarcosyndicalismebook"
 name = "AnarcosyndicalismeBOOK"
-description.en = "Digital library CMS for sharing texts, PDFs and EPUBs"
-description.fr = "CMS de bibliothèque numérique pour partager textes, PDF et EPUB"
+description.en = "Federated digital library CMS for sharing texts, PDFs and EPUBs"
+description.fr = "CMS de bibliothèque numérique fédérée pour partager textes, PDF et EPUB"
 
-version = "1.3.1~ynh23"
+version = "1.3.2~ynh1"
 
 maintainers = ["AnARCHIS12"]
 
@@ -111,8 +111,8 @@ ram.runtime = "128M"
 
 [resources]
     [resources.sources.main]
-    url = "https://gitliberty.unionlibertaireanarchiste.org/Anarcosyndicalismebook/anarcosyndicalismebook/archive/cf66b0a02504ae9576b27ed33a2777cbb52876b3.tar.gz"
-    sha256 = "7a814f8ecb699040bc07415020d957070c16afa478dab9ba7fbd7c0704af00cf"
+    url = "https://gitliberty.unionlibertaireanarchiste.org/Anarcosyndicalismebook/anarcosyndicalismebook/archive/v1.3.2-lts.tar.gz"
+    sha256 = "cd28523031dbf8d5863b276306a44461e15ce7972962284c03819b61659490cb"
 
     [resources.system_user]
 
