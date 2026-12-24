@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.3.2~ynh2] - 2026-12-24
+- Updated the source checksum to the refreshed `v1.3.2-lts` archive, which now includes two fixes (the version number does not change). The previous checksum no longer matched, so downloads of the source failed.
+- The chosen language no longer changes by itself after going back in the browser history, reopening a tab or moving through the catalogue pages.
+- Confirmation questions in the administration use the site's own translated window, with the theme colours, instead of the browser dialog.
+
 ## [1.3.1~ynh23] - 2026-12-09
 - Migrated upstream repository, documentation links, and source archive from Codeberg to GitLiberty (`gitliberty.unionlibertaireanarchiste.org`, commit `cf66b0a0`), so existing instances can check and apply updates from the new forge.
 
